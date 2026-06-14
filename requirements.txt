@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-core
+langchain-openai
+langchain-text-splitters
+langgraph
+python-dotenv
+pymupdf
+pydantic
+plotly

@@ -1,0 +1,610 @@
+2026-06-14 02:36:55 | INFO     | app | Session reset by user
+2026-06-14 03:31:04 | INFO     | app | Indexing: 85jkr_harrypotter_1.pdf
+2026-06-14 03:31:19 | INFO     | app | Indexed '85jkr_harrypotter_1.pdf' — 604 chunks
+2026-06-14 03:31:19 | INFO     | app | Indexing: NIPS-2017-attention-is-all-you-need-Paper.pdf
+2026-06-14 03:31:24 | INFO     | app | Indexed 'NIPS-2017-attention-is-all-you-need-Paper.pdf' — 43 chunks
+2026-06-14 03:31:45 | INFO     | app | User query: 'hey'
+2026-06-14 03:31:45 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:31:45 | INFO     | orchestrator | Routing — query='hey', skip_rag=True
+2026-06-14 03:31:45 | INFO     | orchestrator | Retrieve node skipped (greeting)
+2026-06-14 03:31:45 | INFO     | orchestrator | Grade node skipped (greeting)
+2026-06-14 03:31:45 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:31:45 | INFO     | generator_agent | Generator called — query='hey...', chunks=0
+2026-06-14 03:31:46 | WARNING  | generator_agent | Generator received 0 chunks — returning fallback message
+2026-06-14 03:31:46 | INFO     | orchestrator | Generate node done
+2026-06-14 03:32:10 | INFO     | app | User query: 'what information u have about the documents i shared?'
+2026-06-14 03:32:10 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:32:10 | INFO     | orchestrator | Routing — query='what information u have about the documents i shared?', skip_rag=False
+2026-06-14 03:32:10 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:32:10 | INFO     | retriever_agent | Retriever called — query='what information u have about the documents i shared?...', vectorstores=2
+2026-06-14 03:32:10 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:32:11 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:32:11 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:32:11 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:32:11 | INFO     | grader_agent | Grader called — query='what information u have about the documents i shared?...', chunks_in=16
+2026-06-14 03:32:12 | DEBUG    | grader_agent |   Chunk [0] page=58 → score='no'
+2026-06-14 03:32:12 | DEBUG    | grader_agent |   Chunk [1] page=242 → score='no'
+2026-06-14 03:32:13 | DEBUG    | grader_agent |   Chunk [2] page=241 → score='no'
+2026-06-14 03:32:14 | DEBUG    | grader_agent |   Chunk [3] page=184 → score='no'
+2026-06-14 03:32:14 | DEBUG    | grader_agent |   Chunk [4] page=79 → score='no'
+2026-06-14 03:32:15 | DEBUG    | grader_agent |   Chunk [5] page=58 → score='no'
+2026-06-14 03:32:16 | DEBUG    | grader_agent |   Chunk [6] page=114 → score='no'
+2026-06-14 03:32:17 | DEBUG    | grader_agent |   Chunk [7] page=184 → score='no'
+2026-06-14 03:32:17 | DEBUG    | grader_agent |   Chunk [8] page=10 → score='no'
+2026-06-14 03:32:18 | DEBUG    | grader_agent |   Chunk [9] page=11 → score='no'
+2026-06-14 03:32:18 | DEBUG    | grader_agent |   Chunk [10] page=1 → score='no'
+2026-06-14 03:32:19 | DEBUG    | grader_agent |   Chunk [11] page=10 → score='no'
+2026-06-14 03:32:20 | DEBUG    | grader_agent |   Chunk [12] page=11 → score='no'
+2026-06-14 03:32:21 | DEBUG    | grader_agent |   Chunk [13] page=9 → score='no'
+2026-06-14 03:32:21 | DEBUG    | grader_agent |   Chunk [14] page=3 → score='no'
+2026-06-14 03:32:22 | DEBUG    | grader_agent |   Chunk [15] page=10 → score='no'
+2026-06-14 03:32:22 | WARNING  | grader_agent | Grader filtered out ALL chunks — falling back to original set
+2026-06-14 03:32:22 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:32:22 | INFO     | generator_agent | Generator called — query='what information u have about the documents i shared?...', chunks=16
+2026-06-14 03:32:23 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:32:23 | INFO     | orchestrator | Generate node done
+2026-06-14 03:32:24 | INFO     | app | RAGAS: {'faithfulness': 0.0, 'answer_relevancy': 0.0, 'context_precision': 0.0, 'context_recall': 0.0}
+2026-06-14 03:32:24 | WARNING  | app | Guardrail triggered — faithfulness=0.00
+2026-06-14 03:32:24 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:32:26 | INFO     | generator_agent | Follow-ups generated: ["What exactly is the 'You-Know-What' in vault seven hundred and thirteen, and why is it so important?", "Can you explain the significance of the invisibility cloak and its history with Harry's father?", "Why does Professor Snape have such a strong dislike for Harry, and how does it relate to his past with Harry's father?"]
+2026-06-14 03:32:53 | INFO     | app | Indexing: 85jkr_harrypotter_1.pdf
+2026-06-14 03:33:01 | INFO     | app | Indexed '85jkr_harrypotter_1.pdf' — 604 chunks
+2026-06-14 03:33:01 | INFO     | app | Indexing: NIPS-2017-attention-is-all-you-need-Paper.pdf
+2026-06-14 03:33:06 | INFO     | app | Indexed 'NIPS-2017-attention-is-all-you-need-Paper.pdf' — 43 chunks
+2026-06-14 03:33:18 | INFO     | app | User query: 'what information u have about the documents i shared with u'
+2026-06-14 03:33:18 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:33:18 | INFO     | orchestrator | Routing — query='what information u have about the documents i shared with u', skip_rag=False
+2026-06-14 03:33:18 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:33:18 | INFO     | retriever_agent | Retriever called — query='what information u have about the documents i shared with u...', vectorstores=2
+2026-06-14 03:33:19 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:33:19 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:33:19 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:33:19 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:33:19 | INFO     | grader_agent | Grader called — query='what information u have about the documents i shared with u...', chunks_in=16
+2026-06-14 03:33:20 | DEBUG    | grader_agent |   Chunk [0] page=184 → score='no'
+2026-06-14 03:33:21 | DEBUG    | grader_agent |   Chunk [1] page=242 → score='no'
+2026-06-14 03:33:21 | DEBUG    | grader_agent |   Chunk [2] page=58 → score='no'
+2026-06-14 03:33:22 | DEBUG    | grader_agent |   Chunk [3] page=241 → score='no'
+2026-06-14 03:33:22 | DEBUG    | grader_agent |   Chunk [4] page=184 → score='no'
+2026-06-14 03:33:23 | DEBUG    | grader_agent |   Chunk [5] page=186 → score='no'
+2026-06-14 03:33:24 | DEBUG    | grader_agent |   Chunk [6] page=58 → score='no'
+2026-06-14 03:33:24 | DEBUG    | grader_agent |   Chunk [7] page=240 → score='no'
+2026-06-14 03:33:25 | DEBUG    | grader_agent |   Chunk [8] page=10 → score='no'
+2026-06-14 03:33:26 | DEBUG    | grader_agent |   Chunk [9] page=1 → score='no'
+2026-06-14 03:33:26 | DEBUG    | grader_agent |   Chunk [10] page=11 → score='no'
+2026-06-14 03:33:27 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:33:27 | DEBUG    | grader_agent |   Chunk [12] page=3 → score='no'
+2026-06-14 03:33:28 | DEBUG    | grader_agent |   Chunk [13] page=10 → score='no'
+2026-06-14 03:33:29 | DEBUG    | grader_agent |   Chunk [14] page=9 → score='no'
+2026-06-14 03:33:30 | DEBUG    | grader_agent |   Chunk [15] page=9 → score='no'
+2026-06-14 03:33:30 | WARNING  | grader_agent | Grader filtered out ALL chunks — falling back to original set
+2026-06-14 03:33:30 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:33:30 | INFO     | generator_agent | Generator called — query='what information u have about the documents i shared with u...', chunks=16
+2026-06-14 03:33:30 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:33:30 | INFO     | orchestrator | Generate node done
+2026-06-14 03:33:32 | INFO     | app | RAGAS: {'faithfulness': 0.0, 'answer_relevancy': 0.0, 'context_precision': 0.0, 'context_recall': 0.0}
+2026-06-14 03:33:32 | WARNING  | app | Guardrail triggered — faithfulness=0.00
+2026-06-14 03:33:32 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:33:33 | INFO     | generator_agent | Follow-ups generated: ['What is the significance of the You-Know-What in vault seven hundred and thirteen?', 'Why does Dumbledore emphasize the importance of truth being treated with caution?', 'How did Hagrid come to have the tiny golden key and the letter from Dumbledore?']
+2026-06-14 03:33:40 | INFO     | app | User query: 'What is the significance of the You-Know-What in vault seven hundred and thirteen?'
+2026-06-14 03:33:40 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:33:40 | INFO     | orchestrator | Routing — query='What is the significance of the You-Know-What in vault seven', skip_rag=False
+2026-06-14 03:33:40 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:33:40 | INFO     | retriever_agent | Retriever called — query='What is the significance of the You-Know-What in vault seven...', vectorstores=2
+2026-06-14 03:33:40 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:33:41 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:33:41 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:33:41 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:33:41 | INFO     | grader_agent | Grader called — query='What is the significance of the You-Know-What in vault seven...', chunks_in=16
+2026-06-14 03:33:42 | DEBUG    | grader_agent |   Chunk [0] page=58 → score='yes'
+2026-06-14 03:33:42 | DEBUG    | grader_agent |   Chunk [1] page=60 → score='yes'
+2026-06-14 03:33:43 | DEBUG    | grader_agent |   Chunk [2] page=114 → score='yes'
+2026-06-14 03:33:43 | DEBUG    | grader_agent |   Chunk [3] page=60 → score='yes'
+2026-06-14 03:33:44 | DEBUG    | grader_agent |   Chunk [4] page=9 → score='no'
+2026-06-14 03:33:45 | DEBUG    | grader_agent |   Chunk [5] page=59 → score='no'
+2026-06-14 03:33:45 | DEBUG    | grader_agent |   Chunk [6] page=86 → score='no'
+2026-06-14 03:33:46 | DEBUG    | grader_agent |   Chunk [7] page=58 → score='no'
+2026-06-14 03:33:46 | DEBUG    | grader_agent |   Chunk [8] page=9 → score='no'
+2026-06-14 03:33:47 | DEBUG    | grader_agent |   Chunk [9] page=5 → score='no'
+2026-06-14 03:33:48 | DEBUG    | grader_agent |   Chunk [10] page=5 → score='no'
+2026-06-14 03:33:48 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:33:49 | DEBUG    | grader_agent |   Chunk [12] page=10 → score='no'
+2026-06-14 03:33:50 | DEBUG    | grader_agent |   Chunk [13] page=3 → score='no'
+2026-06-14 03:33:50 | DEBUG    | grader_agent |   Chunk [14] page=3 → score='no'
+2026-06-14 03:33:51 | DEBUG    | grader_agent |   Chunk [15] page=2 → score='no'
+2026-06-14 03:33:51 | INFO     | grader_agent | Grader done — 4/16 chunks approved
+2026-06-14 03:33:51 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:33:51 | INFO     | generator_agent | Generator called — query='What is the significance of the You-Know-What in vault seven...', chunks=4
+2026-06-14 03:33:52 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:33:52 | INFO     | orchestrator | Generate node done
+2026-06-14 03:33:53 | INFO     | app | RAGAS: {'faithfulness': 0.0, 'answer_relevancy': 0.0, 'context_precision': 0.8, 'context_recall': 0.9}
+2026-06-14 03:33:53 | WARNING  | app | Guardrail triggered — faithfulness=0.00
+2026-06-14 03:33:53 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:33:54 | INFO     | generator_agent | Follow-ups generated: ['What is the significance of the item in vault seven hundred and thirteen, and why is it so heavily guarded?', 'How does the security system at Gringotts work to ensure the safety of its vaults, especially those like vault seven hundred and thirteen?', "Why was the vault emptied on the same day as the break-in, and was there any connection between Hagrid's visit and the attempted robbery?"]
+2026-06-14 03:34:32 | INFO     | app | User query: 'What is the significance of the item in vault seven hundred and thirteen, and why is it so heavily guarded?'
+2026-06-14 03:34:32 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:34:32 | INFO     | orchestrator | Routing — query='What is the significance of the item in vault seven hundred ', skip_rag=False
+2026-06-14 03:34:32 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:34:32 | INFO     | retriever_agent | Retriever called — query='What is the significance of the item in vault seven hundred ...', vectorstores=2
+2026-06-14 03:34:33 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:34:33 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:34:33 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:34:33 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:34:33 | INFO     | grader_agent | Grader called — query='What is the significance of the item in vault seven hundred ...', chunks_in=16
+2026-06-14 03:34:34 | DEBUG    | grader_agent |   Chunk [0] page=60 → score='yes'
+2026-06-14 03:34:35 | DEBUG    | grader_agent |   Chunk [1] page=58 → score='yes'
+2026-06-14 03:34:35 | DEBUG    | grader_agent |   Chunk [2] page=60 → score='yes'
+2026-06-14 03:34:36 | DEBUG    | grader_agent |   Chunk [3] page=114 → score='no'
+2026-06-14 03:34:37 | DEBUG    | grader_agent |   Chunk [4] page=131 → score='no'
+2026-06-14 03:34:37 | DEBUG    | grader_agent |   Chunk [5] page=131 → score='yes'
+2026-06-14 03:34:38 | DEBUG    | grader_agent |   Chunk [6] page=177 → score='yes'
+2026-06-14 03:34:38 | DEBUG    | grader_agent |   Chunk [7] page=58 → score='no'
+2026-06-14 03:34:39 | DEBUG    | grader_agent |   Chunk [8] page=9 → score='no'
+2026-06-14 03:34:39 | DEBUG    | grader_agent |   Chunk [9] page=5 → score='no'
+2026-06-14 03:34:40 | DEBUG    | grader_agent |   Chunk [10] page=4 → score='no'
+2026-06-14 03:34:41 | DEBUG    | grader_agent |   Chunk [11] page=3 → score='no'
+2026-06-14 03:34:41 | DEBUG    | grader_agent |   Chunk [12] page=2 → score='no'
+2026-06-14 03:34:42 | DEBUG    | grader_agent |   Chunk [13] page=8 → score='no'
+2026-06-14 03:34:43 | DEBUG    | grader_agent |   Chunk [14] page=9 → score='no'
+2026-06-14 03:34:43 | DEBUG    | grader_agent |   Chunk [15] page=3 → score='no'
+2026-06-14 03:34:43 | INFO     | grader_agent | Grader done — 5/16 chunks approved
+2026-06-14 03:34:43 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:34:43 | INFO     | generator_agent | Generator called — query='What is the significance of the item in vault seven hundred ...', chunks=5
+2026-06-14 03:34:47 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:34:47 | INFO     | orchestrator | Generate node done
+2026-06-14 03:34:49 | INFO     | app | RAGAS: {'faithfulness': 0.9, 'answer_relevancy': 0.95, 'context_precision': 0.85, 'context_recall': 0.9}
+2026-06-14 03:34:49 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:34:50 | INFO     | generator_agent | Follow-ups generated: ['What other security measures does Gringotts use to protect high-security vaults like seven hundred and thirteen?', "How did Professor Dumbledore know that the Sorcerer's Stone needed to be moved from Gringotts to Hogwarts?", 'What role does Nicolas Flamel play in the story, and how is his relationship with Dumbledore significant?']
+2026-06-14 03:39:14 | INFO     | app | Indexing: 85jkr_harrypotter_1.pdf
+2026-06-14 03:39:22 | INFO     | app | Indexed '85jkr_harrypotter_1.pdf' — 604 chunks
+2026-06-14 03:39:22 | INFO     | app | Indexing: NIPS-2017-attention-is-all-you-need-Paper.pdf
+2026-06-14 03:39:26 | INFO     | app | Indexed 'NIPS-2017-attention-is-all-you-need-Paper.pdf' — 43 chunks
+2026-06-14 03:39:43 | INFO     | app | User query: 'hey'
+2026-06-14 03:39:44 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:39:44 | INFO     | orchestrator | Routing — query='hey', skip_rag=True
+2026-06-14 03:39:44 | INFO     | orchestrator | Retrieve node skipped (greeting)
+2026-06-14 03:39:44 | INFO     | orchestrator | Grade node skipped (greeting)
+2026-06-14 03:39:44 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:39:44 | INFO     | generator_agent | Generator called — query='hey...', chunks=0
+2026-06-14 03:39:44 | WARNING  | generator_agent | Generator received 0 chunks — returning fallback message
+2026-06-14 03:39:44 | INFO     | orchestrator | Generate node done
+2026-06-14 03:39:50 | INFO     | app | User query: 'hey'
+2026-06-14 03:39:50 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:39:50 | INFO     | orchestrator | Routing — query='hey', skip_rag=True
+2026-06-14 03:39:50 | INFO     | orchestrator | Retrieve node skipped (greeting)
+2026-06-14 03:39:50 | INFO     | orchestrator | Grade node skipped (greeting)
+2026-06-14 03:39:50 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:39:50 | INFO     | generator_agent | Generator called — query='hey...', chunks=0
+2026-06-14 03:39:50 | WARNING  | generator_agent | Generator received 0 chunks — returning fallback message
+2026-06-14 03:39:50 | INFO     | orchestrator | Generate node done
+2026-06-14 03:40:14 | INFO     | app | User query: 'what is transformers'
+2026-06-14 03:40:14 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:40:15 | INFO     | orchestrator | Routing — query='what is transformers', skip_rag=False
+2026-06-14 03:40:15 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:40:15 | INFO     | retriever_agent | Retriever called — query='what is transformers...', vectorstores=2
+2026-06-14 03:40:16 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:40:16 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:40:16 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:40:16 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:40:16 | INFO     | grader_agent | Grader called — query='what is transformers...', chunks_in=16
+2026-06-14 03:40:17 | DEBUG    | grader_agent |   Chunk [0] page=12 → score='no'
+2026-06-14 03:40:17 | DEBUG    | grader_agent |   Chunk [1] page=141 → score='no'
+2026-06-14 03:40:18 | DEBUG    | grader_agent |   Chunk [2] page=188 → score='no'
+2026-06-14 03:40:19 | DEBUG    | grader_agent |   Chunk [3] page=74 → score='no'
+2026-06-14 03:40:19 | DEBUG    | grader_agent |   Chunk [4] page=8 → score='no'
+2026-06-14 03:40:20 | DEBUG    | grader_agent |   Chunk [5] page=226 → score='no'
+2026-06-14 03:40:21 | DEBUG    | grader_agent |   Chunk [6] page=90 → score='no'
+2026-06-14 03:40:22 | DEBUG    | grader_agent |   Chunk [7] page=91 → score='no'
+2026-06-14 03:40:22 | DEBUG    | grader_agent |   Chunk [8] page=3 → score='yes'
+2026-06-14 03:40:23 | DEBUG    | grader_agent |   Chunk [9] page=2 → score='yes'
+2026-06-14 03:40:24 | DEBUG    | grader_agent |   Chunk [10] page=9 → score='yes'
+2026-06-14 03:40:24 | DEBUG    | grader_agent |   Chunk [11] page=2 → score='yes'
+2026-06-14 03:40:25 | DEBUG    | grader_agent |   Chunk [12] page=8 → score='yes'
+2026-06-14 03:40:26 | DEBUG    | grader_agent |   Chunk [13] page=8 → score='yes'
+2026-06-14 03:40:26 | DEBUG    | grader_agent |   Chunk [14] page=2 → score='yes'
+2026-06-14 03:40:27 | DEBUG    | grader_agent |   Chunk [15] page=1 → score='yes'
+2026-06-14 03:40:27 | INFO     | grader_agent | Grader done — 8/16 chunks approved
+2026-06-14 03:40:27 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:40:27 | INFO     | generator_agent | Generator called — query='what is transformers...', chunks=8
+2026-06-14 03:40:30 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:40:30 | INFO     | orchestrator | Generate node done
+2026-06-14 03:40:32 | INFO     | app | RAGAS: {'faithfulness': 0.9, 'answer_relevancy': 1.0, 'context_precision': 0.8, 'context_recall': 0.9}
+2026-06-14 03:40:32 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:40:33 | INFO     | generator_agent | Follow-ups generated: ['How does the Transformer model compare to traditional RNN-based models in terms of computational efficiency and performance?', 'What are the specific advantages of using multi-head attention in the Transformer model?', 'How can the Transformer architecture be adapted for tasks beyond text, such as image or audio processing?']
+2026-06-14 03:40:48 | INFO     | app | User query: 'hey'
+2026-06-14 03:40:48 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:40:48 | INFO     | orchestrator | Routing — query='hey', skip_rag=True
+2026-06-14 03:40:48 | INFO     | orchestrator | Retrieve node skipped (greeting)
+2026-06-14 03:40:48 | INFO     | orchestrator | Grade node skipped (greeting)
+2026-06-14 03:40:48 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:40:48 | INFO     | generator_agent | Generator called — query='hey...', chunks=0
+2026-06-14 03:40:48 | WARNING  | generator_agent | Generator received 0 chunks — returning fallback message
+2026-06-14 03:40:48 | INFO     | orchestrator | Generate node done
+2026-06-14 03:41:00 | INFO     | app | User query: 'who killed harry poter'
+2026-06-14 03:41:00 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:41:00 | INFO     | orchestrator | Routing — query='who killed harry poter', skip_rag=False
+2026-06-14 03:41:00 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:41:00 | INFO     | retriever_agent | Retriever called — query='who killed harry poter...', vectorstores=2
+2026-06-14 03:41:01 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:41:01 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:41:01 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:41:01 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:41:01 | INFO     | grader_agent | Grader called — query='who killed harry poter...', chunks_in=16
+2026-06-14 03:41:02 | DEBUG    | grader_agent |   Chunk [0] page=219 → score='no'
+2026-06-14 03:41:03 | DEBUG    | grader_agent |   Chunk [1] page=97 → score='no'
+2026-06-14 03:41:03 | DEBUG    | grader_agent |   Chunk [2] page=42 → score='yes'
+2026-06-14 03:41:04 | DEBUG    | grader_agent |   Chunk [3] page=239 → score='no'
+2026-06-14 03:41:04 | DEBUG    | grader_agent |   Chunk [4] page=44 → score='yes'
+2026-06-14 03:41:05 | DEBUG    | grader_agent |   Chunk [5] page=208 → score='no'
+2026-06-14 03:41:06 | DEBUG    | grader_agent |   Chunk [6] page=238 → score='no'
+2026-06-14 03:41:06 | DEBUG    | grader_agent |   Chunk [7] page=45 → score='no'
+2026-06-14 03:41:07 | DEBUG    | grader_agent |   Chunk [8] page=4 → score='no'
+2026-06-14 03:41:08 | DEBUG    | grader_agent |   Chunk [9] page=8 → score='no'
+2026-06-14 03:41:08 | DEBUG    | grader_agent |   Chunk [10] page=5 → score='no'
+2026-06-14 03:41:09 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:41:10 | DEBUG    | grader_agent |   Chunk [12] page=1 → score='no'
+2026-06-14 03:41:10 | DEBUG    | grader_agent |   Chunk [13] page=1 → score='no'
+2026-06-14 03:41:11 | DEBUG    | grader_agent |   Chunk [14] page=8 → score='no'
+2026-06-14 03:41:12 | DEBUG    | grader_agent |   Chunk [15] page=9 → score='no'
+2026-06-14 03:41:12 | INFO     | grader_agent | Grader done — 2/16 chunks approved
+2026-06-14 03:41:12 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:41:12 | INFO     | generator_agent | Generator called — query='who killed harry poter...', chunks=2
+2026-06-14 03:41:14 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:41:14 | INFO     | orchestrator | Generate node done
+2026-06-14 03:41:15 | INFO     | app | RAGAS: {'faithfulness': 0.8, 'answer_relevancy': 0.7, 'context_precision': 0.9, 'context_recall': 0.6}
+2026-06-14 03:41:15 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:41:16 | INFO     | generator_agent | Follow-ups generated: ['Who was the person casting the curse that killed Lily and James Potter?', 'Why did the curse not work on Harry when it killed others?', 'What happened to the person who cast the curse after it failed to kill Harry?']
+2026-06-14 03:42:22 | INFO     | app | User query: 'can the transformer paper could be useful in the world of harry poter'
+2026-06-14 03:42:22 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:42:22 | INFO     | orchestrator | Routing — query='can the transformer paper could be useful in the world of ha', skip_rag=False
+2026-06-14 03:42:22 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:42:22 | INFO     | retriever_agent | Retriever called — query='can the transformer paper could be useful in the world of ha...', vectorstores=2
+2026-06-14 03:42:22 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:42:23 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:42:23 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:42:23 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:42:23 | INFO     | grader_agent | Grader called — query='can the transformer paper could be useful in the world of ha...', chunks_in=16
+2026-06-14 03:42:23 | DEBUG    | grader_agent |   Chunk [0] page=53 → score='no'
+2026-06-14 03:42:24 | DEBUG    | grader_agent |   Chunk [1] page=52 → score='no'
+2026-06-14 03:42:25 | DEBUG    | grader_agent |   Chunk [2] page=64 → score='no'
+2026-06-14 03:42:26 | DEBUG    | grader_agent |   Chunk [3] page=51 → score='no'
+2026-06-14 03:42:26 | DEBUG    | grader_agent |   Chunk [4] page=64 → score='no'
+2026-06-14 03:42:27 | DEBUG    | grader_agent |   Chunk [5] page=11 → score='no'
+2026-06-14 03:42:28 | DEBUG    | grader_agent |   Chunk [6] page=145 → score='no'
+2026-06-14 03:42:29 | DEBUG    | grader_agent |   Chunk [7] page=41 → score='no'
+2026-06-14 03:42:30 | DEBUG    | grader_agent |   Chunk [8] page=8 → score='no'
+2026-06-14 03:42:31 | DEBUG    | grader_agent |   Chunk [9] page=8 → score='no'
+2026-06-14 03:42:31 | DEBUG    | grader_agent |   Chunk [10] page=2 → score='no'
+2026-06-14 03:42:32 | DEBUG    | grader_agent |   Chunk [11] page=3 → score='no'
+2026-06-14 03:42:33 | DEBUG    | grader_agent |   Chunk [12] page=9 → score='no'
+2026-06-14 03:42:33 | DEBUG    | grader_agent |   Chunk [13] page=1 → score='no'
+2026-06-14 03:42:34 | DEBUG    | grader_agent |   Chunk [14] page=8 → score='no'
+2026-06-14 03:42:34 | DEBUG    | grader_agent |   Chunk [15] page=2 → score='no'
+2026-06-14 03:42:34 | WARNING  | grader_agent | Grader filtered out ALL chunks — falling back to original set
+2026-06-14 03:42:34 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:42:34 | INFO     | generator_agent | Generator called — query='can the transformer paper could be useful in the world of ha...', chunks=16
+2026-06-14 03:42:38 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:42:38 | INFO     | orchestrator | Generate node done
+2026-06-14 03:42:40 | INFO     | app | RAGAS: {'faithfulness': 0.5, 'answer_relevancy': 0.6, 'context_precision': 0.2, 'context_recall': 0.3}
+2026-06-14 03:42:40 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:42:41 | INFO     | generator_agent | Follow-ups generated: ['What are some of the most popular shops in Diagon Alley where Harry might buy his school supplies?', 'How does the wizarding economy work, and what is the value of Galleons, Sickles, and Knuts compared to Muggle currency?', "What is the significance of Hagrid's role in introducing Harry to the wizarding world and how does it impact Harry's journey?"]
+2026-06-14 03:45:06 | INFO     | app | User query: 'What are some of the most popular shops in Diagon Alley where Harry might buy his school supplies?'
+2026-06-14 03:45:06 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:45:06 | INFO     | orchestrator | Routing — query='What are some of the most popular shops in Diagon Alley wher', skip_rag=False
+2026-06-14 03:45:06 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:45:06 | INFO     | retriever_agent | Retriever called — query='What are some of the most popular shops in Diagon Alley wher...', vectorstores=2
+2026-06-14 03:45:07 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:45:07 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:45:07 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:45:07 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:45:07 | INFO     | grader_agent | Grader called — query='What are some of the most popular shops in Diagon Alley wher...', chunks_in=16
+2026-06-14 03:45:08 | DEBUG    | grader_agent |   Chunk [0] page=53 → score='no'
+2026-06-14 03:45:09 | DEBUG    | grader_agent |   Chunk [1] page=52 → score='no'
+2026-06-14 03:45:09 | DEBUG    | grader_agent |   Chunk [2] page=53 → score='yes'
+2026-06-14 03:45:10 | DEBUG    | grader_agent |   Chunk [3] page=56 → score='yes'
+2026-06-14 03:45:11 | DEBUG    | grader_agent |   Chunk [4] page=61 → score='yes'
+2026-06-14 03:45:11 | DEBUG    | grader_agent |   Chunk [5] page=65 → score='yes'
+2026-06-14 03:45:12 | DEBUG    | grader_agent |   Chunk [6] page=64 → score='yes'
+2026-06-14 03:45:13 | DEBUG    | grader_agent |   Chunk [7] page=64 → score='yes'
+2026-06-14 03:45:13 | DEBUG    | grader_agent |   Chunk [8] page=4 → score='no'
+2026-06-14 03:45:14 | DEBUG    | grader_agent |   Chunk [9] page=4 → score='no'
+2026-06-14 03:45:15 | DEBUG    | grader_agent |   Chunk [10] page=1 → score='no'
+2026-06-14 03:45:15 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:45:16 | DEBUG    | grader_agent |   Chunk [12] page=3 → score='no'
+2026-06-14 03:45:16 | DEBUG    | grader_agent |   Chunk [13] page=5 → score='no'
+2026-06-14 03:45:17 | DEBUG    | grader_agent |   Chunk [14] page=10 → score='no'
+2026-06-14 03:45:18 | DEBUG    | grader_agent |   Chunk [15] page=10 → score='no'
+2026-06-14 03:45:18 | INFO     | grader_agent | Grader done — 6/16 chunks approved
+2026-06-14 03:45:18 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:45:18 | INFO     | generator_agent | Generator called — query='What are some of the most popular shops in Diagon Alley wher...', chunks=6
+2026-06-14 03:45:24 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:45:24 | INFO     | orchestrator | Generate node done
+2026-06-14 03:45:25 | INFO     | app | RAGAS: {'faithfulness': 0.9, 'answer_relevancy': 1.0, 'context_precision': 0.8, 'context_recall': 0.9}
+2026-06-14 03:45:25 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:45:26 | INFO     | generator_agent | Follow-ups generated: ['What are the specific characteristics or features that make Ollivanders wands unique compared to other wand makers?', 'How do the different types of cauldrons available at Diagon Alley affect potion-making, and why is a pewter cauldron specifically recommended for Hogwarts students?', "What are some of the most intriguing or unique books available at Flourish and Blotts, and how do they contribute to a wizard's education?"]
+2026-06-14 03:48:11 | INFO     | app | User query: 'what was my last question?'
+2026-06-14 03:48:11 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:48:11 | INFO     | orchestrator | Routing — query='what was my last question?', skip_rag=False
+2026-06-14 03:48:11 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:48:11 | INFO     | retriever_agent | Retriever called — query='what was my last question?...', vectorstores=2
+2026-06-14 03:48:12 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:48:13 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:48:13 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:48:13 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:48:13 | INFO     | grader_agent | Grader called — query='what was my last question?...', chunks_in=16
+2026-06-14 03:48:14 | DEBUG    | grader_agent |   Chunk [0] page=45 → score='no'
+2026-06-14 03:48:15 | DEBUG    | grader_agent |   Chunk [1] page=212 → score='no'
+2026-06-14 03:48:15 | DEBUG    | grader_agent |   Chunk [2] page=233 → score='no'
+2026-06-14 03:48:16 | DEBUG    | grader_agent |   Chunk [3] page=191 → score='no'
+2026-06-14 03:48:17 | DEBUG    | grader_agent |   Chunk [4] page=108 → score='no'
+2026-06-14 03:48:17 | DEBUG    | grader_agent |   Chunk [5] page=213 → score='no'
+2026-06-14 03:48:18 | DEBUG    | grader_agent |   Chunk [6] page=211 → score='no'
+2026-06-14 03:48:19 | DEBUG    | grader_agent |   Chunk [7] page=234 → score='no'
+2026-06-14 03:48:19 | DEBUG    | grader_agent |   Chunk [8] page=8 → score='no'
+2026-06-14 03:48:20 | DEBUG    | grader_agent |   Chunk [9] page=1 → score='no'
+2026-06-14 03:48:21 | DEBUG    | grader_agent |   Chunk [10] page=10 → score='no'
+2026-06-14 03:48:21 | DEBUG    | grader_agent |   Chunk [11] page=8 → score='no'
+2026-06-14 03:48:22 | DEBUG    | grader_agent |   Chunk [12] page=4 → score='no'
+2026-06-14 03:48:22 | DEBUG    | grader_agent |   Chunk [13] page=10 → score='no'
+2026-06-14 03:48:23 | DEBUG    | grader_agent |   Chunk [14] page=1 → score='no'
+2026-06-14 03:48:24 | DEBUG    | grader_agent |   Chunk [15] page=11 → score='no'
+2026-06-14 03:48:24 | WARNING  | grader_agent | Grader filtered out ALL chunks — falling back to original set
+2026-06-14 03:48:24 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:48:24 | INFO     | generator_agent | Generator called — query='what was my last question?...', chunks=16
+2026-06-14 03:48:25 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:48:25 | INFO     | orchestrator | Generate node done
+2026-06-14 03:48:27 | INFO     | app | RAGAS: {'faithfulness': 0.0, 'answer_relevancy': 0.0, 'context_precision': 0.0, 'context_recall': 0.0}
+2026-06-14 03:48:27 | WARNING  | app | Guardrail triggered — faithfulness=0.00
+2026-06-14 03:48:27 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:48:28 | INFO     | generator_agent | Follow-ups generated: ["What specific event led to Voldemort's disappearance the night he tried to kill Harry?", 'How did Hagrid acquire the dragon egg, and what were the consequences of this acquisition?', 'Why did Snape have a reputation for being disliked among students and teachers at Hogwarts?']
+2026-06-14 03:48:48 | INFO     | app | User query: 'hi'
+2026-06-14 03:48:48 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:48:48 | INFO     | orchestrator | Routing — query='hi', skip_rag=True
+2026-06-14 03:48:48 | INFO     | orchestrator | Retrieve node skipped (greeting)
+2026-06-14 03:48:49 | INFO     | orchestrator | Grade node skipped (greeting)
+2026-06-14 03:48:49 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:48:49 | INFO     | generator_agent | Generator called — query='hi...', chunks=0
+2026-06-14 03:48:49 | WARNING  | generator_agent | Generator received 0 chunks — returning fallback message
+2026-06-14 03:48:49 | INFO     | orchestrator | Generate node done
+2026-06-14 03:49:10 | INFO     | app | User query: 'myjhe harry poter kai baare mai batao'
+2026-06-14 03:49:10 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:49:10 | INFO     | orchestrator | Routing — query='myjhe harry poter kai baare mai batao', skip_rag=False
+2026-06-14 03:49:10 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:49:10 | INFO     | retriever_agent | Retriever called — query='myjhe harry poter kai baare mai batao...', vectorstores=2
+2026-06-14 03:49:10 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:49:11 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:49:11 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:49:11 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:49:11 | INFO     | grader_agent | Grader called — query='myjhe harry poter kai baare mai batao...', chunks_in=16
+2026-06-14 03:49:12 | DEBUG    | grader_agent |   Chunk [0] page=97 → score='yes'
+2026-06-14 03:49:12 | DEBUG    | grader_agent |   Chunk [1] page=212 → score='yes'
+2026-06-14 03:49:13 | DEBUG    | grader_agent |   Chunk [2] page=249 → score='yes'
+2026-06-14 03:49:13 | DEBUG    | grader_agent |   Chunk [3] page=37 → score='yes'
+2026-06-14 03:49:14 | DEBUG    | grader_agent |   Chunk [4] page=249 → score='yes'
+2026-06-14 03:49:14 | DEBUG    | grader_agent |   Chunk [5] page=133 → score='yes'
+2026-06-14 03:49:15 | DEBUG    | grader_agent |   Chunk [6] page=219 → score='yes'
+2026-06-14 03:49:16 | DEBUG    | grader_agent |   Chunk [7] page=63 → score='yes'
+2026-06-14 03:49:16 | DEBUG    | grader_agent |   Chunk [8] page=4 → score='no'
+2026-06-14 03:49:17 | DEBUG    | grader_agent |   Chunk [9] page=5 → score='no'
+2026-06-14 03:49:17 | DEBUG    | grader_agent |   Chunk [10] page=4 → score='no'
+2026-06-14 03:49:18 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:49:19 | DEBUG    | grader_agent |   Chunk [12] page=10 → score='no'
+2026-06-14 03:49:19 | DEBUG    | grader_agent |   Chunk [13] page=1 → score='no'
+2026-06-14 03:49:20 | DEBUG    | grader_agent |   Chunk [14] page=9 → score='no'
+2026-06-14 03:49:20 | DEBUG    | grader_agent |   Chunk [15] page=11 → score='no'
+2026-06-14 03:49:20 | INFO     | grader_agent | Grader done — 8/16 chunks approved
+2026-06-14 03:49:20 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:49:20 | INFO     | generator_agent | Generator called — query='myjhe harry poter kai baare mai batao...', chunks=8
+2026-06-14 03:49:26 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:49:26 | INFO     | orchestrator | Generate node done
+2026-06-14 03:49:28 | INFO     | app | RAGAS: {'faithfulness': 0.9, 'answer_relevancy': 0.9, 'context_precision': 0.85, 'context_recall': 0.8}
+2026-06-14 03:49:28 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:49:29 | INFO     | generator_agent | Follow-ups generated: ["What are the characteristics of each Hogwarts house, and how do they influence the students' experiences at the school?", "How does Harry's relationship with Hagrid evolve throughout his first year at Hogwarts?", 'What are the implications of Harry receiving a Nimbus Two Thousand, and how does it affect his status among his peers?']
+2026-06-14 03:49:49 | INFO     | app | User query: 'mujhe harry poter ki girlfriend ka naam batao'
+2026-06-14 03:49:49 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:49:49 | INFO     | orchestrator | Routing — query='mujhe harry poter ki girlfriend ka naam batao', skip_rag=False
+2026-06-14 03:49:49 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:49:49 | INFO     | retriever_agent | Retriever called — query='mujhe harry poter ki girlfriend ka naam batao...', vectorstores=2
+2026-06-14 03:49:50 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:49:50 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:49:50 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:49:50 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:49:50 | INFO     | grader_agent | Grader called — query='mujhe harry poter ki girlfriend ka naam batao...', chunks_in=16
+2026-06-14 03:49:51 | DEBUG    | grader_agent |   Chunk [0] page=97 → score='yes'
+2026-06-14 03:49:51 | DEBUG    | grader_agent |   Chunk [1] page=4 → score='no'
+2026-06-14 03:49:52 | DEBUG    | grader_agent |   Chunk [2] page=85 → score='yes'
+2026-06-14 03:49:52 | DEBUG    | grader_agent |   Chunk [3] page=65 → score='no'
+2026-06-14 03:49:53 | DEBUG    | grader_agent |   Chunk [4] page=138 → score='no'
+2026-06-14 03:49:54 | DEBUG    | grader_agent |   Chunk [5] page=63 → score='no'
+2026-06-14 03:49:54 | DEBUG    | grader_agent |   Chunk [6] page=79 → score='no'
+2026-06-14 03:49:55 | DEBUG    | grader_agent |   Chunk [7] page=87 → score='no'
+2026-06-14 03:49:55 | DEBUG    | grader_agent |   Chunk [8] page=4 → score='no'
+2026-06-14 03:49:56 | DEBUG    | grader_agent |   Chunk [9] page=4 → score='no'
+2026-06-14 03:49:57 | DEBUG    | grader_agent |   Chunk [10] page=5 → score='no'
+2026-06-14 03:49:57 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:49:58 | DEBUG    | grader_agent |   Chunk [12] page=1 → score='no'
+2026-06-14 03:49:59 | DEBUG    | grader_agent |   Chunk [13] page=1 → score='no'
+2026-06-14 03:49:59 | DEBUG    | grader_agent |   Chunk [14] page=9 → score='no'
+2026-06-14 03:50:00 | DEBUG    | grader_agent |   Chunk [15] page=3 → score='no'
+2026-06-14 03:50:00 | INFO     | grader_agent | Grader done — 2/16 chunks approved
+2026-06-14 03:50:00 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:50:00 | INFO     | generator_agent | Generator called — query='mujhe harry poter ki girlfriend ka naam batao...', chunks=2
+2026-06-14 03:50:02 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:50:02 | INFO     | orchestrator | Generate node done
+2026-06-14 03:50:04 | INFO     | app | RAGAS: {'faithfulness': 0.8, 'answer_relevancy': 0.5, 'context_precision': 0.3, 'context_recall': 0.2}
+2026-06-14 03:50:04 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:50:05 | INFO     | generator_agent | Follow-ups generated: ['What were the reactions of the other students when Harry was sorted into Gryffindor?', 'How did the Sorting Hat decide which house each student belonged to?', "What was Hermione Granger's first impression of Harry Potter and Ron Weasley?"]
+2026-06-14 03:51:06 | INFO     | app | User query: 'what informaton u have on the documents i shared with u '
+2026-06-14 03:51:06 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:51:06 | INFO     | orchestrator | Routing — query='what informaton u have on the documents i shared with u ', skip_rag=False
+2026-06-14 03:51:06 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:51:06 | INFO     | retriever_agent | Retriever called — query='what informaton u have on the documents i shared with u ...', vectorstores=2
+2026-06-14 03:51:07 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:51:07 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:51:07 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 03:51:07 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:51:07 | INFO     | grader_agent | Grader called — query='what informaton u have on the documents i shared with u ...', chunks_in=16
+2026-06-14 03:51:08 | DEBUG    | grader_agent |   Chunk [0] page=184 → score='no'
+2026-06-14 03:51:09 | DEBUG    | grader_agent |   Chunk [1] page=242 → score='no'
+2026-06-14 03:51:11 | DEBUG    | grader_agent |   Chunk [2] page=58 → score='no'
+2026-06-14 03:51:12 | DEBUG    | grader_agent |   Chunk [3] page=241 → score='no'
+2026-06-14 03:51:13 | DEBUG    | grader_agent |   Chunk [4] page=58 → score='no'
+2026-06-14 03:51:13 | DEBUG    | grader_agent |   Chunk [5] page=186 → score='no'
+2026-06-14 03:51:14 | DEBUG    | grader_agent |   Chunk [6] page=26 → score='no'
+2026-06-14 03:51:15 | DEBUG    | grader_agent |   Chunk [7] page=114 → score='no'
+2026-06-14 03:51:16 | DEBUG    | grader_agent |   Chunk [8] page=1 → score='no'
+2026-06-14 03:51:17 | DEBUG    | grader_agent |   Chunk [9] page=10 → score='no'
+2026-06-14 03:51:17 | DEBUG    | grader_agent |   Chunk [10] page=11 → score='no'
+2026-06-14 03:51:18 | DEBUG    | grader_agent |   Chunk [11] page=4 → score='no'
+2026-06-14 03:51:18 | DEBUG    | grader_agent |   Chunk [12] page=9 → score='no'
+2026-06-14 03:51:19 | DEBUG    | grader_agent |   Chunk [13] page=3 → score='no'
+2026-06-14 03:51:20 | DEBUG    | grader_agent |   Chunk [14] page=5 → score='no'
+2026-06-14 03:51:20 | DEBUG    | grader_agent |   Chunk [15] page=10 → score='no'
+2026-06-14 03:51:20 | WARNING  | grader_agent | Grader filtered out ALL chunks — falling back to original set
+2026-06-14 03:51:20 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:51:20 | INFO     | generator_agent | Generator called — query='what informaton u have on the documents i shared with u ...', chunks=16
+2026-06-14 03:51:26 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:51:26 | INFO     | orchestrator | Generate node done
+2026-06-14 03:51:28 | INFO     | app | RAGAS: {'faithfulness': 0.8, 'answer_relevancy': 0.9, 'context_precision': 0.7, 'context_recall': 0.6}
+2026-06-14 03:51:28 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:51:29 | INFO     | generator_agent | Follow-ups generated: ['What specific enchantments did the professors use to guard the Stone, and how do they work?', 'Why is it important for Harry to know the truth about his past, and how might this affect his future decisions?', 'How does the invisibility cloak work, and are there any limitations or risks associated with using it?']
+2026-06-14 03:55:10 | INFO     | app | Indexing: Complete-Sex-Education-Guide-Recommended-by-Doctors-2d-Edition-English.pdf
+2026-06-14 03:55:16 | INFO     | app | Indexed 'Complete-Sex-Education-Guide-Recommended-by-Doctors-2d-Edition-English.pdf' — 450 chunks
+2026-06-14 03:55:32 | INFO     | app | User query: 'what is sex?'
+2026-06-14 03:55:32 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:55:32 | INFO     | orchestrator | Routing — query='what is sex?', skip_rag=False
+2026-06-14 03:55:32 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:55:32 | INFO     | retriever_agent | Retriever called — query='what is sex?...', vectorstores=3
+2026-06-14 03:55:32 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:55:33 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:55:33 | DEBUG    | retriever_agent |   Vectorstore [2]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:55:33 | INFO     | retriever_agent | Retriever done — 24 unique chunks returned
+2026-06-14 03:55:33 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:55:33 | INFO     | grader_agent | Grader called — query='what is sex?...', chunks_in=24
+2026-06-14 03:55:34 | DEBUG    | grader_agent |   Chunk [0] page=227 → score='no'
+2026-06-14 03:55:35 | DEBUG    | grader_agent |   Chunk [1] page=91 → score='no'
+2026-06-14 03:55:36 | DEBUG    | grader_agent |   Chunk [2] page=227 → score='no'
+2026-06-14 03:55:36 | DEBUG    | grader_agent |   Chunk [3] page=42 → score='no'
+2026-06-14 03:55:37 | DEBUG    | grader_agent |   Chunk [4] page=8 → score='no'
+2026-06-14 03:55:38 | DEBUG    | grader_agent |   Chunk [5] page=28 → score='no'
+2026-06-14 03:55:38 | DEBUG    | grader_agent |   Chunk [6] page=215 → score='no'
+2026-06-14 03:55:39 | DEBUG    | grader_agent |   Chunk [7] page=81 → score='no'
+2026-06-14 03:55:40 | DEBUG    | grader_agent |   Chunk [8] page=6 → score='no'
+2026-06-14 03:55:40 | DEBUG    | grader_agent |   Chunk [9] page=2 → score='no'
+2026-06-14 03:55:41 | DEBUG    | grader_agent |   Chunk [10] page=6 → score='no'
+2026-06-14 03:55:41 | DEBUG    | grader_agent |   Chunk [11] page=6 → score='no'
+2026-06-14 03:55:42 | DEBUG    | grader_agent |   Chunk [12] page=5 → score='no'
+2026-06-14 03:55:42 | DEBUG    | grader_agent |   Chunk [13] page=5 → score='no'
+2026-06-14 03:55:43 | DEBUG    | grader_agent |   Chunk [14] page=2 → score='no'
+2026-06-14 03:55:44 | DEBUG    | grader_agent |   Chunk [15] page=5 → score='no'
+2026-06-14 03:55:44 | DEBUG    | grader_agent |   Chunk [16] page=104 → score='yes'
+2026-06-14 03:55:45 | DEBUG    | grader_agent |   Chunk [17] page=190 → score='yes'
+2026-06-14 03:55:45 | DEBUG    | grader_agent |   Chunk [18] page=13 → score='yes'
+2026-06-14 03:55:46 | DEBUG    | grader_agent |   Chunk [19] page=190 → score='yes'
+2026-06-14 03:55:47 | DEBUG    | grader_agent |   Chunk [20] page=12 → score='yes'
+2026-06-14 03:55:47 | DEBUG    | grader_agent |   Chunk [21] page=104 → score='yes'
+2026-06-14 03:55:48 | DEBUG    | grader_agent |   Chunk [22] page=106 → score='yes'
+2026-06-14 03:55:48 | DEBUG    | grader_agent |   Chunk [23] page=105 → score='yes'
+2026-06-14 03:55:48 | INFO     | grader_agent | Grader done — 8/24 chunks approved
+2026-06-14 03:55:48 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:55:48 | INFO     | generator_agent | Generator called — query='what is sex?...', chunks=8
+2026-06-14 03:55:51 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:55:51 | INFO     | orchestrator | Generate node done
+2026-06-14 03:55:53 | INFO     | app | RAGAS: {'faithfulness': 1.0, 'answer_relevancy': 0.9, 'context_precision': 0.9, 'context_recall': 0.95}
+2026-06-14 03:55:53 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:55:54 | INFO     | generator_agent | Follow-ups generated: ['How does cultural and religious background influence perceptions and practices of sexual intercourse?', 'What are the psychological impacts of engaging in consensual versus non-consensual sexual activities?', 'How does sex education in different countries address the topic of consent and its importance in sexual relationships?']
+2026-06-14 03:56:13 | INFO     | app | User query: 'how to have sex?'
+2026-06-14 03:56:13 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 03:56:13 | INFO     | orchestrator | Routing — query='how to have sex?', skip_rag=False
+2026-06-14 03:56:13 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 03:56:13 | INFO     | retriever_agent | Retriever called — query='how to have sex?...', vectorstores=3
+2026-06-14 03:56:14 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:56:14 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:56:14 | DEBUG    | retriever_agent |   Vectorstore [2]: pulled 8 docs, 8 new after dedup
+2026-06-14 03:56:14 | INFO     | retriever_agent | Retriever done — 24 unique chunks returned
+2026-06-14 03:56:14 | INFO     | orchestrator | Grade node executing...
+2026-06-14 03:56:14 | INFO     | grader_agent | Grader called — query='how to have sex?...', chunks_in=24
+2026-06-14 03:56:15 | DEBUG    | grader_agent |   Chunk [0] page=117 → score='no'
+2026-06-14 03:56:16 | DEBUG    | grader_agent |   Chunk [1] page=227 → score='no'
+2026-06-14 03:56:16 | DEBUG    | grader_agent |   Chunk [2] page=73 → score='no'
+2026-06-14 03:56:17 | DEBUG    | grader_agent |   Chunk [3] page=219 → score='no'
+2026-06-14 03:56:18 | DEBUG    | grader_agent |   Chunk [4] page=164 → score='no'
+2026-06-14 03:56:18 | DEBUG    | grader_agent |   Chunk [5] page=228 → score='no'
+2026-06-14 03:56:19 | DEBUG    | grader_agent |   Chunk [6] page=227 → score='no'
+2026-06-14 03:56:20 | DEBUG    | grader_agent |   Chunk [7] page=72 → score='no'
+2026-06-14 03:56:20 | DEBUG    | grader_agent |   Chunk [8] page=6 → score='no'
+2026-06-14 03:56:21 | DEBUG    | grader_agent |   Chunk [9] page=6 → score='no'
+2026-06-14 03:56:22 | DEBUG    | grader_agent |   Chunk [10] page=5 → score='no'
+2026-06-14 03:56:22 | DEBUG    | grader_agent |   Chunk [11] page=6 → score='no'
+2026-06-14 03:56:23 | DEBUG    | grader_agent |   Chunk [12] page=5 → score='no'
+2026-06-14 03:56:24 | DEBUG    | grader_agent |   Chunk [13] page=2 → score='no'
+2026-06-14 03:56:24 | DEBUG    | grader_agent |   Chunk [14] page=3 → score='no'
+2026-06-14 03:56:25 | DEBUG    | grader_agent |   Chunk [15] page=9 → score='no'
+2026-06-14 03:56:25 | DEBUG    | grader_agent |   Chunk [16] page=108 → score='yes'
+2026-06-14 03:56:26 | DEBUG    | grader_agent |   Chunk [17] page=108 → score='no'
+2026-06-14 03:56:27 | DEBUG    | grader_agent |   Chunk [18] page=173 → score='yes'
+2026-06-14 03:56:27 | DEBUG    | grader_agent |   Chunk [19] page=173 → score='yes'
+2026-06-14 03:56:28 | DEBUG    | grader_agent |   Chunk [20] page=130 → score='yes'
+2026-06-14 03:56:28 | DEBUG    | grader_agent |   Chunk [21] page=107 → score='no'
+2026-06-14 03:56:29 | DEBUG    | grader_agent |   Chunk [22] page=109 → score='no'
+2026-06-14 03:56:30 | DEBUG    | grader_agent |   Chunk [23] page=106 → score='yes'
+2026-06-14 03:56:30 | INFO     | grader_agent | Grader done — 5/24 chunks approved
+2026-06-14 03:56:30 | INFO     | orchestrator | Generate node executing...
+2026-06-14 03:56:30 | INFO     | generator_agent | Generator called — query='how to have sex?...', chunks=5
+2026-06-14 03:56:38 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 03:56:38 | INFO     | orchestrator | Generate node done
+2026-06-14 03:56:39 | INFO     | app | RAGAS: {'faithfulness': 0.9, 'answer_relevancy': 0.95, 'context_precision': 0.85, 'context_recall': 0.9}
+2026-06-14 03:56:39 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 03:56:40 | INFO     | generator_agent | Follow-ups generated: ['What are some effective ways to initiate a conversation about sexual readiness and boundaries with a partner?', 'How can individuals ensure they are emotionally and mentally prepared for a sexual relationship?', 'What are the potential consequences of not using protection during sexual intercourse, beyond pregnancy prevention?']
+2026-06-14 10:41:01 | INFO     | app | Indexing: 85jkr_harrypotter_1.pdf
+2026-06-14 10:41:17 | INFO     | app | Indexed '85jkr_harrypotter_1.pdf' — 604 chunks
+2026-06-14 10:41:17 | INFO     | app | Indexing: NIPS-2017-attention-is-all-you-need-Paper.pdf
+2026-06-14 10:41:24 | INFO     | app | Indexed 'NIPS-2017-attention-is-all-you-need-Paper.pdf' — 43 chunks
+2026-06-14 10:42:05 | INFO     | app | User query: 'what information u have on the documents i shared'
+2026-06-14 10:42:05 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 10:42:05 | INFO     | orchestrator | Routing — query='what information u have on the documents i shared', skip_rag=False
+2026-06-14 10:42:05 | INFO     | orchestrator | Retrieve node executing...
+2026-06-14 10:42:05 | INFO     | retriever_agent | Retriever called — query='what information u have on the documents i shared...', vectorstores=2
+2026-06-14 10:42:05 | DEBUG    | retriever_agent |   Vectorstore [0]: pulled 8 docs, 8 new after dedup
+2026-06-14 10:42:06 | DEBUG    | retriever_agent |   Vectorstore [1]: pulled 8 docs, 8 new after dedup
+2026-06-14 10:42:06 | INFO     | retriever_agent | Retriever done — 16 unique chunks returned
+2026-06-14 10:42:06 | INFO     | orchestrator | Grade node executing...
+2026-06-14 10:42:06 | INFO     | grader_agent | Grader called — query='what information u have on the documents i shared...', chunks_in=16
+2026-06-14 10:42:07 | DEBUG    | grader_agent |   Chunk [0] page=114 → score='no'
+2026-06-14 10:42:08 | DEBUG    | grader_agent |   Chunk [1] page=58 → score='no'
+2026-06-14 10:42:08 | DEBUG    | grader_agent |   Chunk [2] page=58 → score='no'
+2026-06-14 10:42:09 | DEBUG    | grader_agent |   Chunk [3] page=242 → score='no'
+2026-06-14 10:42:10 | DEBUG    | grader_agent |   Chunk [4] page=184 → score='no'
+2026-06-14 10:42:10 | DEBUG    | grader_agent |   Chunk [5] page=241 → score='no'
+2026-06-14 10:42:11 | DEBUG    | grader_agent |   Chunk [6] page=26 → score='no'
+2026-06-14 10:42:12 | DEBUG    | grader_agent |   Chunk [7] page=186 → score='no'
+2026-06-14 10:42:12 | DEBUG    | grader_agent |   Chunk [8] page=10 → score='no'
+2026-06-14 10:42:13 | DEBUG    | grader_agent |   Chunk [9] page=1 → score='no'
+2026-06-14 10:42:14 | DEBUG    | grader_agent |   Chunk [10] page=11 → score='no'
+2026-06-14 10:42:14 | DEBUG    | grader_agent |   Chunk [11] page=10 → score='no'
+2026-06-14 10:42:15 | DEBUG    | grader_agent |   Chunk [12] page=9 → score='no'
+2026-06-14 10:42:16 | DEBUG    | grader_agent |   Chunk [13] page=3 → score='no'
+2026-06-14 10:42:16 | DEBUG    | grader_agent |   Chunk [14] page=10 → score='no'
+2026-06-14 10:42:17 | DEBUG    | grader_agent |   Chunk [15] page=11 → score='no'
+2026-06-14 10:42:17 | WARNING  | grader_agent | Grader filtered out ALL chunks — falling back to original set
+2026-06-14 10:42:17 | INFO     | orchestrator | Generate node executing...
+2026-06-14 10:42:17 | INFO     | generator_agent | Generator called — query='what information u have on the documents i shared...', chunks=16
+2026-06-14 10:42:24 | INFO     | generator_agent | Generator produced answer successfully
+2026-06-14 10:42:24 | INFO     | orchestrator | Generate node done
+2026-06-14 10:42:25 | INFO     | app | RAGAS: {'faithfulness': 0.9, 'answer_relevancy': 0.85, 'context_precision': 0.8, 'context_recall': 0.75}
+2026-06-14 10:42:25 | INFO     | generator_agent | Generating follow-up questions...
+2026-06-14 10:42:26 | INFO     | generator_agent | Follow-ups generated: ['What specific item was stored in vault seven hundred and thirteen, and why was it considered so important?', 'Why does Hagrid seem evasive when asked about the Gringotts break-in and the contents of the vault?', 'What role does Professor Dumbledore play in the security measures at Gringotts, and why does he trust Hagrid with such a significant task?']
+2026-06-14 10:42:41 | INFO     | app | User query: 'hi'
+2026-06-14 10:42:41 | INFO     | orchestrator | Orchestrator compiled successfully
+2026-06-14 10:42:41 | INFO     | orchestrator | Routing — query='hi', skip_rag=True
+2026-06-14 10:42:41 | INFO     | orchestrator | Retrieve node skipped (greeting)
+2026-06-14 10:42:41 | INFO     | orchestrator | Grade node skipped (greeting)
+2026-06-14 10:42:41 | INFO     | orchestrator | Generate node executing...
+2026-06-14 10:42:42 | INFO     | generator_agent | Generator called — query='hi...', chunks=0
+2026-06-14 10:42:42 | WARNING  | generator_agent | Generator received 0 chunks — returning fallback message
+2026-06-14 10:42:42 | INFO     | orchestrator | Generate node done
+2026-06-14 10:44:31 | INFO     | app | Session reset
+2026-06-14 10:44:31 | INFO     | app | Indexing: 85jkr_harrypotter_1.pdf
+2026-06-14 10:44:38 | INFO     | app | Indexed '85jkr_harrypotter_1.pdf' — 604 chunks
+2026-06-14 10:44:38 | INFO     | app | Indexing: NIPS-2017-attention-is-all-you-need-Paper.pdf
+2026-06-14 10:44:42 | INFO     | app | Indexed 'NIPS-2017-attention-is-all-you-need-Paper.pdf' — 43 chunks
